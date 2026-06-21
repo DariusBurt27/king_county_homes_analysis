@@ -34,17 +34,13 @@ This project uses public property and sales data from King County.
 
 ## Tools Used
 
-I used MySQL to clean, filter, and aggregate the data. Tableau was used to build the interactive map dashboard.
+I used Python for a small CSV cleaning step, MySQL to clean, filter, and aggregate the data, and Tableau to build the interactive map dashboard.
 
 ## Data Preparation
 
-I loaded the data into tables, then created two analysis datasets with the fields needed for the project.
+I loaded the data into MySQL tables, then created two analysis datasets with the fields needed for the project. Before loading the GIS parcel file, I used a small Python script to clean the CSV because some quote characters and line breaks were causing import issues in MySQL. The script removed problematic quote characters and flattened line breaks inside fields.
 
-The first dataset contains qualifying home sales. I filtered the data to focus on arms length single family residential sales with one building on the parcel and one living unit in the building. This dataset was used to compare ZIP codes by average sale price, sales volume, and price growth over time.
-
-The second dataset contains eligible single family homes, regardless of whether they sold during the sales period. This dataset was used to compare individual homes with the average home size and lot size in their ZIP code.
-
-This setup separated the project into two parts. The sales data shows which ZIP codes have stronger price trends, while the property data shows which homes may be small compared with nearby housing stock.
+The first dataset contains qualifying home sales. I filtered the data to focus on arms length single family residential sales with one building on the parcel and one living unit in the building. The second dataset contains eligible single family homes, regardless of whether they sold during the sales period.
 
 ## Methodology
 
