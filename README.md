@@ -86,5 +86,5 @@ A more precise version of the analysis would compare each home with nearby homes
 
 The analysis also does not estimate redevelopment profit. It does not include zoning restrictions, permitting requirements, construction costs, demolition costs, financing costs, ownership status, environmental constraints, land value versus structure value, or actual property availability. These factors would be necessary before making any real investment decision.
 
-Because of these limitations, the dashboard should be interpreted as a first pass screening tool. It can help identify areas where market strength and potentially underbuilt housing stock appear to overlap, but it should not be used as a final recommendation to buy or redevelop any specific property.
+Because of these limitations, the dashboard should be interpreted as a screening tool. It can help identify areas where market strength and potentially underbuilt housing stock appear to overlap, but it should not be used as a final recommendation to buy or redevelop any specific property.
 
