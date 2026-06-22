@@ -6,8 +6,6 @@ This project analyzes King County housing data to identify areas that may be wor
 
 The analysis is based on the idea that a home builder may be interested in expensive or appreciating ZIP codes where some homes are still relatively small compared with the surrounding housing stock. When those smaller homes are also located on lots larger than the ZIP code average, they may be useful candidates for deeper parcel research.
 
-This project is not intended to prove that any specific property would be profitable to redevelop. Instead, it is a screening tool meant to narrow a large housing market into a more focused set of areas and properties for further investigation.
-
 ## Dashboard
 
 The Tableau dashboard can be viewed here:
